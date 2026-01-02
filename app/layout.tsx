@@ -10,11 +10,11 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] })
 export const metadata: Metadata = {
   title: "BuildStudio - Modern Web Solutions",
   description: "Professional web design and development services for your business",
-  generator: "v0.app",
+  generator: "Mathew Akpama",
   icons: {
     icon: [
       {
-        url: "/icon-light-32x32.png",
+        url: "/icon-light-32x3.png",
         media: "(prefers-color-scheme: light)",
       },
       {
